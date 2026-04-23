@@ -124,9 +124,9 @@ def run_agent(goal: str) -> str:
 
 if __name__ == "__main__":
     goal = (
-        "Analyze the CSV file at 'sample_data.csv'. "
-        "Find the top-selling product and region by revenue. "
-        "Write Python code to compute and print a summary report. "
-        "Then send me an email with the key findings."
+        "Analyze the CSV file at 'superstore.csv'. "
+        "Find the top 3 products by sales, top region by profit, and the worst performing category. "
+        "Write Python code to compute and print a detailed summary report. "
+        "Then send me an email with all the key business insights."
     )
     run_agent(goal)
